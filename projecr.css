@@ -1,0 +1,119 @@
+.site-header{
+    padding-top: 16px;
+    padding-bottom: 20px;
+}
+
+body{
+    margin: 0;
+    padding: 0 24px;
+}
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10px;
+    
+}
+thead,tbody{
+    border: 1px solid black;
+    padding: 8px;
+}
+video, img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+th,td{
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+    vertical-align: middle;
+}
+th.terrestrial planet{
+    text-align: center
+    vertical-align: middle;
+}
+.no-border {
+    border: none;
+}
+caption{
+    text-align:left;
+    caption-side: top;
+    padding-bottom: 16px;
+
+}
+
+
+fieldset{
+    border: none;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea{
+    width: 30%;
+    max-width: 400%;
+    padding: 8px;
+    box-sizing: border-box;
+    
+}
+input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 1px solid black;
+    background-color: white;
+    position: relative;
+    cursor: pointer;
+}
+input[type="checkbox"]:checked {
+    background-color: white;
+}
+input[type="checkbox"]:checked::after {
+    content: "\2713";
+    font-size: 12px;
+    position: absolute;
+    top: -2px;
+    left: 1px;
+    color: black;
+    font-size: 12px;
+}
+.checkbox-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-right: 20px;
+}
+.submit-btn {
+  width: 200px;
+  padding: 10px 20px;
+  background-color: #b3b3b3;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.about-list li{
+    margin-bottom: 16px;
+}
+.about-list a{
+    color: inherit;
+    text-decoration: none;
+}
+.about-list a:hover{
+    text-decoration: underline;
+}
+footer span{
+    margin-right: 15px;
+}
+.site-footer a {
+  margin-right: 15px;
+  color: #3e2a47;
+}
+

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Milestone Project</title>
+        <link rel="stylesheet" href="projecr.css">
+    </head>
+<body>
+
+    <header class="site-header">
+        <img src="images\logo.png"  alt="logo" width="24"height="24" loading="lazy"> 
+        <hr>
+        <h1>Explore Our Solar System<br>Through Data</h1>
+        <p>Understand the planets not just by name,but by measurable<br>facts.From size and mass to gravity and density,this page <br> breaks down the solar system in a clear,data-driven way.</p><br>
+        <nav aria-label="Main navigation">
+            <a href="#table-section"><u>Explore the data</u></a>&nbsp;&nbsp;&nbsp;
+            <a href="#contact-form"><u>Contact us</u></a>
+        </nav>
+    </header>
+     <br><br>
+    <hr>
+   <br>
+    <main class="main-content">
+        <article class="intro-section">
+            <header>
+                <h2>How Plantetary Data Helps Us Understand Space</h2>
+                <p>Planetary science goes beyon images.compairing <b>mass</b>,<b>gravity</b>and <b> density</b>,<br> we gain insights into how planets form,behave,and interact within the solar system.</p>
+            </header>
+
+            <video width="700" height="394" autoplay muted loop playsinline controls>
+  <source src="videos/The Planets In Our Solar System.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+ </article>
+
+  <hr>
+
+<article class="comparison" >
+    <header>
+        <h2>Visualizing the Diffrences Between Planets</h2>
+        <p>Each planet in our solar system has unique physical characteristics. Visual comparisons help highligh how vastly <Br> diffrent terrestrial planets are from gas giants and ice gaints.</p>
+    </header>
+    <figure>
+    <img src="images\nasa-hubble-space-telescope-EZ8Y4L8LumE-unsplash.jpg"
+        alt="size comparison of planets"
+        width="700"
+        height="394"
+        loading="lazy"><br><br>
+        <figcaption>A lineup of worlds,each one distinct.</figcaption>
+        </figure>
+</article>
+<hr>
+
+<article class="table-section" id="table-section">
+    <h2>Planetary Facts at a Glance</h2>
+    <p>Below is a comparative table of the major planets in our solar system.Thw data highlights key<br>physical properties used by astronomers and reserchers worldwide.</p>
+</article>
+<table>
+    <caption>Data about planets of our solar system(Planetary facts taken from Nasa).</caption>
+   
+    <thead>
+        <tr>
+            <th class="no-border" scope="col"></th>
+             <th class="no-border" scope="col"></th>
+            <th scope="col">Name</th>
+            <th scope="col">Mass(10.24kg)</th>
+            <th scope="col">Diameter(km)</th>
+            <th scope="col">Density(kg/m3)</th>
+            <th scope="col">Gravity(m/s2)</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th scope="rowgroup" rowspan="4" class="no-border">Terrestrial planets</th>
+            <td class="no-border"></td>
+            <td>Mercury</td>
+            <td>0.330</td>
+            <td>4,878</td>
+            <td>5427</td>
+            <td>3.7</td>
+        </tr>
+        <tr>
+            <td class="no-border"></td>
+            <td>Venus</td>
+            <td>0.330</td>
+            <td>4,878</td>
+            <td>5427</td>
+            <td>3.7</td>
+        </tr>
+
+        <tr>   
+            <td class="no-border"></td>
+            <td>Earth</td>
+            <td>0.330</td>
+            <td>4,878</td>
+            <td>5427</td>
+            <td>3.7</td>
+        </tr>
+
+        <tr>   
+            <td class="no-border"></td>
+            <td>Mars</td>
+            <td>0.330</td>
+            <td>4,878</td>
+            <td>5427</td>
+            <td>3.7</td>
+        </tr>
+         
+        <tr>
+            <th scope="rowgroup" rowspan="4" > Jovian <br> Planets</th>
+            <th scope="rowgroup" rowspan="2" > Gas Giants</th>
+            <td>Jupiter</td>
+            <td>0.330</td>
+            <td>4,878</td>
+            <td>5427</td>
+            <td>3.7</td>
+            </tr>
+             <tr>
+                <td>Saturn</td>
+                <td>0.330</td>
+                <td>4,878</td>
+                <td>5427</td>
+                <td>3.7</td>
+            </tr>
+            <tr>
+            <th scope="rowgroup" rowspan="2" > Ice Giants</th>
+            <td>Uranus</td>
+            <td>0.330</td>
+            <td>4,878</td>
+            <td>5427</td>
+            <td>3.7</td>
+        </tr>
+
+        <tr>
+            <td>Neptune</td>
+            <td>0.330</td>
+            <td>4,878</td>
+            <td>5427</td>
+            <td>3.7</td>
+        </tr>
+        <tr>
+            <th scope="rowgroup" colspan="2" class="no-border">Dwarf planets</th>
+            <td>Pluto</td>
+            <td>0.330</td>
+            <td>4,878</td>
+            <td>5427</td>
+            <td>3.7</td>
+        </tr>
+    </tbody>
+</table>
+
+<br><br>
+
+<hr>
+
+<br><br>
+
+<article class="contact-section" id="contact-form">
+    <h2>Have Questions About Planetary Science?</h2>
+    <p>Intrest in learning more about space,astronomy, or how planetary data is collected and analyzed><br>Reach out and we'll get back to you.</p>   
+ 
+
+    <form action="register" method="POST">
+        <fieldset>
+            <legend>Full name*</legend>
+            <label for="fullname "></label>
+            <input type="text"
+             id="fullname"
+                name="fullname"
+                placeholder="Fullname"
+                minlength="10" maxlength="20" 
+                required>
+                <br><br>
+
+    <legend>Email*</legend>
+        <label for="email"></label>
+        <input type="email"
+            id="email"
+            name="email*"
+            placeholder="example@example.com"
+            required>
+           <br><br>
+    
+      
+            <label for="City">City*</label><br>
+            <select id="city" name="city" required>
+                <option value="">Choose city</option>
+                <optgroup label="Choose city">
+                    <option value="awka">Awka</option>
+                    <option value="Enugu">Enugu</option>
+                    <option value="Lag">Lagos</option>
+                    <option value="abj">Abuja</option>
+                    <option value="kano">Kano</option>
+                    <option value="ph">Port Harcourt</option>
+                    <option value="aba">Aba</option>
+                    <option value="onitsha">Onitsha</option>
+                    <option value="ibadan">Ibadan</option>
+                    <option value="jos">Jos</option>
+                </optgroup>
+            </select>
+        <br><br>
+           
+            <legend>Phone number*</legend>
+            <label for="Phone"></label>
+        <input type="tel"
+            id="Phone"
+            name="Phone"
+            placeholder="Please enter a vaild phone number"
+            maxlength="11"
+            required><br><br>
+           
+           
+            <label for="message">Message*</label><br>
+        <textarea id="message"
+                        name="message"
+                        rows="8"
+                        cols="50"
+                        maxlength="100" 
+                        placeholder="Enter your message"
+                        required></textarea>
+            <p>100 Characters</p>
+           
+           </fieldset> 
+    
+           <p>How should we contact you?</p>
+           <label >
+            <input type="radio" name="How should we contact you?" value="phone" required>Phone
+           </label>    
+             <label >
+            <input type="radio" name="How should we contact you?" value="email">Email
+           </label>
+             <label >
+            <input type="radio" name="How should we contact you?" value="both">Both
+           </label>
+    
+           <p>How did you hear about us?</p>
+          
+           <label class="checkbox-label">
+            <input type="checkbox" name="How did you hear about us?" value="Friend" checked>Friend
+           </label>
+           <label class="checkbox-label">
+            <input type="checkbox" name="How did you hear about us?" value="TS Academy">TS Academy
+            </label>    
+            <label class="checkbox-label">
+            <input type="checkbox" name="How did you hear about us?" value="Others">Others 
+            </label><br><br><br>
+
+
+            <button type="submit" class="submit-btn">Submit</button>
+            </form>
+</article>
+<br>
+
+            <hr>
+
+          <br>
+    <article class="about-section">
+            <h2>About</h2>
+            <ul class="about-list">
+                <li><a href="#">Planetary Facts</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">World Records</a></li>
+                <li><a href="#">Guides</a></li>
+            </ul>
+        </article>
+            <hr>
+</main>
+            <br><br>
+
+        
+
+<footer class="site-footer">
+<span>&copy; 2026 Theophila.,</span> 
+<span>Design by Amaka </span> 
+<span> All rights reserved</span>
+<br><br>
+   <span> <a href="#">Privacy &amp; Policy</a> </span>
+   <span> <a href="#">Terms &amp; Condition</a> </span>
+</footer>
+
+</body>
+</html>
